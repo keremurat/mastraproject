@@ -1,0 +1,35 @@
+{
+  "username": "testuser",
+  "onboardingComplete": true,
+  "onboardingStep": "complete",
+  "timestamp": "2025-09-04T12:45:05.996Z",
+  "chatHistory": [
+    {
+      "message": "Merhaba! Sisteme hoş geldiniz. Size birkaç soru sormam gerekiyor. İlk olarak, adınızı söyleyebilir misiniz?",
+      "timestamp": "2025-09-04T12:45:05.996Z",
+      "type": "system"
+    },
+    {
+      "message": "Ahmet Yılmaz",
+      "timestamp": "2025-09-04T12:45:10.216Z",
+      "type": "user"
+    },
+    {
+      "message": "Teşekkürler Ahmet Yılmaz! Şimdi de email adresinizi alabilir miyim?",
+      "timestamp": "2025-09-04T12:45:10.216Z",
+      "type": "system"
+    },
+    {
+      "message": "ahmet@example.com",
+      "timestamp": "2025-09-04T12:45:14.294Z",
+      "type": "user"
+    },
+    {
+      "message": "Mükemmel! Bilgilerinizi kaydettim:\n- Ad: Ahmet Yılmaz\n- Email: ahmet@example.com\n\nOnboarding tamamlandı! Artık benimle sohbet edebilirsiniz. Size nasıl yardımcı olabilirim?",
+      "timestamp": "2025-09-04T12:45:14.294Z",
+      "type": "system"
+    }
+  ],
+  "fullName": "Ahmet Yılmaz",
+  "email": "ahmet@example.com"
+}
